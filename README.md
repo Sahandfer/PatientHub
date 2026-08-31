@@ -2,7 +2,7 @@
 
 > A unified hub to create, simulate, and evaluate methods for patient/client simulation.
 
-**[Read the Docs](https://sahandfer.github.io/PatientHub/)**📚
+**[Read the Docs](https://sahandfer.github.io/PatientHub/)**  📚
 
 ## Papers
 
@@ -121,7 +121,7 @@ If you find our work useful for your research, please kindly cite our paper as f
 ```
 
 ```bibtex
-@misc{sabour2026patientacttheorygroundedmentalhealth,
+@misc{sabour2026patientact,
       title={PatientAct: Theory-Grounded Mental Health Client Simulation}, 
       author={Sahand Sabour and TszYam NG and Yaqian Chen and Guanqun Bi and Jialu Zhao and Minlie Huang},
       year={2026},
